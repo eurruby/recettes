@@ -1,5 +1,5 @@
 ## Pâté créole
-* [pâte brisée]
+* [pâte brisée](PateBrisee.md)
 * anisette
 * vanille
 * [cari de poulet](CariBichik.md)
