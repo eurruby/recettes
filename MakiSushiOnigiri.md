@@ -4,7 +4,7 @@
 * 1 capoc riz japonica
 * 3x3 cm algue kombu
 * 2 cs vinaigre de riz
-* 1 cs sucre
+* 1/2 cs sucre
 * 1/2 cc sel
 
 1. rincer le riz et faire tremper 1/2 heure
