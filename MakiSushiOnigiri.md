@@ -23,5 +23,5 @@
 * 1/2 cc sésame noir
 ou
 * 2 cs mayonnaise
-* 2 cs sauce algérienne
+* 2 cs sauce algérienne/samouraï
 
