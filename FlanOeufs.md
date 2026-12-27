@@ -1,9 +1,9 @@
 ## Flan aux œufs
-* 1 litre de lait
-* 6 œufs
-* 100g de sucre
-* 100g de sucre pour le caramel
-* 1 gousse de vanille
+* 1/2 litre de lait
+* 3 œufs
+* 50g de sucre
+* 50g de sucre pour le caramel
+* 1/2 gousse de vanille
 
 1. faire bouillir le lait
 1. faire chauffer le sucre pour le caramel avec un peu d'eau

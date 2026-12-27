@@ -1,10 +1,10 @@
 ## Gougères
 * muscade
-* 150 g de farine
-* 150 g de gruyère/conté râpé
-* 80 g de beurre
+* 110 g de farine
+* 110 g de gruyère/conté râpé
+* 60 g de beurre
 * poivre
-* 4 oeufs
+* 3 oeufs
 
 1. préchauffez le four à 180°C
 2. portez 25 cl d'eau à ébullition, avec le beurre coupé en morceaux
